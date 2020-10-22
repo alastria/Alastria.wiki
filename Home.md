@@ -5,5 +5,6 @@ Alastria Technical Teams are working to create a set of elements for infrastruct
 
 # Index
 * [Roadmap 2019 - 2021](https://github.com/alastria/Alastria/wiki/Alastria-2019-2021-Roadmap)
+* [Code of Conduct](https://github.com/alastria/Alastria/wiki/Code-of-Conduct)
 * Collaboration Guidelines
 * Tools
